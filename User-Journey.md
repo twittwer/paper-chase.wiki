@@ -1,14 +1,14 @@
 
 - Liste von Schnitzeljagd Konfigurationen
   - gefiltert nach Nähe (GPS)
-- >> Auswahl einer Schnitzeljagd
+- _Auswahl einer Schnitzeljagd_
 - Routenführung zum ersten POI 
-- >> Ankunft am POI
+- _Ankunft am POI_
 - Anzeige der Frage mit Antwortmöglichkeiten
   - richtige Antwort: POI wird grün markiert und weiter
   - falsche Antwort: POI wird rot markiert und weiter
 - Liste der nächsten POIs
   - wenn die nächsten POIs zu einer Gruppe gehören
   - ansonsten direkt zur Routenführung
-- >> Auswahl eines POIs
+- _Auswahl eines POIs_
 - Routenführung zum nächsten POI
